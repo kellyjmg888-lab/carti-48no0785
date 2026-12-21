@@ -143,9 +143,6 @@ main{max-width:880px;margin:0 auto;padding:14px 12px 40px}
 .contact:active{opacity:.9}
 .contact span{font-size:12.5px;color:#cbd5e1;line-height:1.35}
 .contact b{font-size:16px;letter-spacing:0;white-space:nowrap;color:#fff}
-.contact.light{background:#fff;color:var(--ink);border:1px solid var(--line)}
-.contact.light span{color:var(--muted)}
-.contact.light b{color:var(--blue);font-size:14px}
 
 /* ---------- key/value ---------- */
 .kv{display:grid;grid-template-columns:1fr;margin:0}
@@ -203,9 +200,6 @@ ul.links{list-style:none;margin:0;padding:0}
 ul.links li{padding:7px 0;border-top:1px dashed #e2e8f0;font-size:14.5px;line-height:1.5}
 ul.links li:first-child{border-top:0;padding-top:0}
 ul.links a{font-weight:600;word-break:break-all}
-.qrrow{display:flex;align-items:center;gap:12px;margin-top:10px;padding-top:10px;border-top:1px dashed #e2e8f0}
-.qrrow .tile{width:96px;flex:none}
-.qrrow p{margin:0;font-size:13px;color:var(--muted)}
 
 /* ---------- galleries (사진) ---------- */
 .gallery{
