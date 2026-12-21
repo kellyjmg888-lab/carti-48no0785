@@ -111,6 +111,18 @@ main{max-width:880px;margin:0 auto;padding:14px 12px 40px}
 .badge.gray{background:#e2e8f0;color:#334155}
 .badge.blue{background:var(--blue);color:#fff}
 
+/* ---------- warranty summary (보증수리 상단) ---------- */
+.wsum>div{flex:1;min-width:0}
+.wsum b{display:block;margin-bottom:6px}
+.wchips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.wchip{
+  flex:none;white-space:nowrap;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:3px 11px;font-size:13px;font-weight:700;line-height:1.45;letter-spacing:-.01em;
+}
+.wchip.red{color:#b91c1c;border-color:var(--red-line)}
+.wchip.orange{color:#9a3412;border-color:var(--orange-line)}
+.wnote{margin:2px 4px 0}
+
 /* ---------- hero ---------- */
 .hero-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;margin:10px 0 14px}
 .hero-box .tile{border-radius:0;border:0;box-shadow:none}
