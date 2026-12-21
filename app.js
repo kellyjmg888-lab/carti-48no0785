@@ -71,6 +71,7 @@
   var idx = 0;
   var zoomed = false;
   var lastTap = 0;
+  var lastTouchZoom = 0;
   var touchStart = null;
 
   function setZoom(on) {
@@ -137,6 +138,7 @@
 
   /* 두 번 탭 / 더블클릭 확대 */
   stage.addEventListener('dblclick', function (e) {
+    if (Date.now() - lastTouchZoom < 800) return; /* 터치 더블탭으로 이미 처리됨 */
     if (e.target && e.target.tagName === 'IMG') {
       e.preventDefault();
       setZoom(!zoomed);
@@ -161,6 +163,7 @@
       var now = Date.now();
       if (now - lastTap < 340) {
         lastTap = 0;
+        lastTouchZoom = now;
         setZoom(!zoomed);
       } else {
         lastTap = now;
