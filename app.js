@@ -19,10 +19,25 @@
     for (var j = 0; j < chips.length; j++) {
       chips[j].classList.toggle('is-active', j === cur);
     }
+    if (cur !== lastCur) {
+      lastCur = cur;
+      var chip = chips[cur];
+      var bar = chip && chip.parentElement;
+      if (chip && bar) {
+        var br = bar.getBoundingClientRect();
+        var cr = chip.getBoundingClientRect();
+        var delta = (cr.left + cr.width / 2) - (br.left + br.width / 2);
+        if (Math.abs(delta) > 4 && bar.scrollBy) {
+          bar.scrollBy({ left: delta, behavior: 'smooth' });
+        }
+      }
+    }
   }
+  var lastCur = -1;
   window.addEventListener('scroll', updateChips, { passive: true });
   window.addEventListener('resize', updateChips);
   updateChips();
+
 
   /* ---------- 인쇄 / PDF ---------- */
   var printBtn = document.getElementById('printBtn');
