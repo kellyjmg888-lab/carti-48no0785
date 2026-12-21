@@ -117,6 +117,7 @@
     if (e.key === 'Escape') close();
     else if (e.key === 'ArrowLeft') show(idx - 1);
     else if (e.key === 'ArrowRight') show(idx + 1);
+    else if (e.key === '+' || e.key === '=') setZoom(!zoomed);
   });
 
   /* 두 번 탭 / 더블클릭 확대 */
